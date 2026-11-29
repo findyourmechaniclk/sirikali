@@ -19,6 +19,12 @@ jobs:
       with:
          path: Linux
     -
+      name: Cache Qt6
+      uses: actions/cache@v4
+      with:
+        path: ${{github.workspace}}/qt6
+        key: ${{ runner.os }}-qt6-${{ env.QT6_VERSION }}
+    -
       name: Install Qt6
       uses: jurplel/install-qt-action@v3
       with:
