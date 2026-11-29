@@ -1,6 +1,7 @@
 name: Linux Qt6 Git
 
 on:
+  workflow_dispatch:
   push:
     branches:
     - master
